@@ -1,0 +1,77 @@
+/* ==========================================================
+   File: css/menu.css
+   Owner: Mazen / مازن
+   ----------------------------------------------------------
+   The menu book: two pages side by side with prev / next buttons.
+   Colours come from base.css.
+   ========================================================== */
+
+.book {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  padding: 4px 0;
+}
+
+.book-pages {
+  flex: 1;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 12px;
+  min-width: 0;
+}
+
+.book-pages .menu-page {
+  margin: 0;
+}
+
+/* a fixed ratio keeps the book from jumping while the new page loads */
+.book-pages img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 560 / 767;
+  object-fit: cover;
+  background: #1d2d45;
+}
+
+.book-arrow {
+  border: 1px solid #536078;
+  background: #1d2d45;
+  color: #e8d9c2;
+  border-radius: 3px;
+  padding: 18px 14px;
+  min-width: 74px;
+  font: 800 9px 'DM Sans', sans-serif;
+  letter-spacing: 0.12em;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.book-arrow:hover,
+.book-arrow:focus-visible {
+  background: #843348;
+  border-color: #a44b60;
+  color: #fff4e6;
+}
+
+@media (max-width: 650px) {
+  .book {
+    flex-wrap: wrap;
+    gap: 8px;
+  }
+
+  .book-pages {
+    order: -1;
+    flex-basis: 100%;
+    grid-template-columns: 1fr;
+  }
+
+  .book-arrow {
+    flex: 1;
+    padding: 14px 10px;
+  }
+}
+
+/* بدون حركة تقيلة في الكتاب */
+.book-arrow, .book-pages img, .button { transition: none; }
+.button:hover { transform: none; }
