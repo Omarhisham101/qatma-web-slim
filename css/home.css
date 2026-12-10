@@ -1,0 +1,13 @@
+/* ==========================================================
+   File: css/home.css
+   Owner: Youssef A / يوسف أ
+   ----------------------------------------------------------
+   Small fixes for the home page on its own (the hero and the
+   benefits strip). Everything else comes from base.css.
+   ========================================================== */
+
+@media (max-width: 900px) {
+  .benefits {
+    grid-template-columns: 1fr 1fr;
+  }
+}
