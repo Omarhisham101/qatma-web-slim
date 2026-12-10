@@ -154,25 +154,3 @@ img.brand-symbol{border:0;border-radius:11px;background:transparent;object-fit:c
 .footer-nav{display:flex;justify-content:flex-end;gap:20px}
 .review-stars{margin-bottom:8px;font-size:13px;letter-spacing:3px;color:var(--gold)}
 .review b{font-size:12px;color:var(--cream)}
-@media(max-width:900px){
-.site-header{padding:0 5%}
-.main-nav{gap:15px}
-.section-pad{padding:80px 7.5%}
-.delivery-grid{grid-template-columns:repeat(2,1fr)}
-.reservation-section{gap:5%}
-.reservation-card{padding:27px}
-.reviews{grid-template-columns:1fr}
-}
-@media(max-width:700px){
-.qatmah-cover{min-height:300px!important}
-.qatmah-cover h3{font-size:clamp(40px,11vw,56px)!important}
-.qatmah-cover p{font-size:13px!important}
-#delivery .category-tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:10px}
-}
-
-@media(max-width:370px){
-.delivery-grid,.form-two{grid-template-columns:1fr}
-.product-photo{height:185px}
-.product-details p{min-height:0}
-.hero h1{font-size:49px}
-}
