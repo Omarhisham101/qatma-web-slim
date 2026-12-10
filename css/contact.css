@@ -6,11 +6,6 @@
    desktop and stack on a smaller screen.
    ========================================================== */
 
-@media (max-width: 900px) {
-  .feedback-grid {
-    grid-template-columns: 1fr;
-  }
-}
 
 .rating-hint {
   margin-top: 4px;
