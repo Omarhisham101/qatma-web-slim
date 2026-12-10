@@ -169,65 +169,7 @@ img.brand-symbol{border:0;border-radius:11px;background:transparent;object-fit:c
 .qatmah-cover p{font-size:13px!important}
 #delivery .category-tabs{flex-wrap:nowrap;overflow-x:auto;padding-bottom:10px}
 }
-@media(max-width:650px){
-.announcement{font-size:7px}
-.benefits{grid-template-columns:1fr 1fr}
-.site-header{height:70px}
-.brand-symbol{width:37px;height:37px;font-size:24px}
-.brand-word{font-size:17px}
-.mobile-menu-btn{display:block;border:0;background:transparent;color:var(--cream);font-size:21px;margin:0 12px 0 auto}
-.main-nav{display:none;position:absolute;top:70px;left:0;right:0;flex-direction:column;align-items:flex-start;gap:18px;padding:20px 7%;background:var(--ink);border-bottom:1px solid var(--line)}
-.main-nav.open{display:flex}
-.header-cart{padding:9px 10px;gap:6px}
-.header-cart span:nth-child(2){display:none}
-.hero{display:flex;flex-direction:column;align-items:stretch;padding:53px 6% 65px;gap:15px}
-.hero-art{height:320px;margin-top:10px}
-.hero-image{inset:0 6% 0 9%}
-.hero-label{width:85px;height:85px;left:0;top:25px;font-size:9px}
-.hero-proof{margin-top:33px}
-.section-pad,.footer,.closing-banner{padding-left:6%;padding-right:6%}
-.section-top{display:block}
-.section-top>p{margin-top:14px}
-.menu-feature,.story-section{grid-template-columns:1fr}
-.menu-feature-copy{padding:28px}
-.menu-feature-copy h3{font-size:32px}
-.menu-bottom-note{font-size:7px;line-height:1.6;align-items:flex-start}
-.delivery-heading{align-items:flex-start}
-.delivery-heading p{max-width:280px;line-height:1.7}
-.delivery-badge{width:72px;height:72px;flex-shrink:0;font-size:7px}
-.category-tabs,.rating-stars{gap:6px}
-.category-tabs button{padding:8px 10px;font-size:8px}
-.delivery-grid{grid-template-columns:1fr 1fr;gap:10px}
-.product-photo{height:130px}
-.product-details{padding:11px}
-.product-title-line h3{font-size:14px}
-.product-price{font-size:9px}
-.product-details p{font-size:8px;min-height:42px}
-.quantity-stepper{height:29px}
-.quantity-stepper button{width:24px;height:27px}
-.quantity-stepper span{width:16px;font-size:9px}
-.add-cart-btn{padding:9px 6px;font-size:7px}
-.story-photo,.rating-card{min-height:290px}
-.photo-sticker{left:16px;bottom:-20px;width:80px;height:80px;font-size:9px}
-.story-copy{padding:60px 8%}
-.reservation-section{grid-template-columns:1fr;gap:30px}
-.reservation-card{padding:25px 20px}
-.form-two{gap:9px}
-.closing-banner{display:block;padding:52px 6%}
-.closing-banner .button{margin-top:24px}
-.footer-main{grid-template-columns:1fr 1fr;gap:18px}
-.footer-main>p{grid-column:1/-1;grid-row:2;text-align:left}
-.footer-nav{grid-column:1/-1;grid-row:3;justify-content:flex-start}
-.footer-bottom{font-size:6px}
-.cart-drawer{padding:23px 20px}
-.footer{padding-top:30px;padding-bottom:18px}
-.checkout-panel{padding:29px 21px}
-.menu-gallery-wrap{padding:10px;background:#17263b}
-.wa-float{bottom:14px;left:14px;padding:9px 14px;font-size:11px}
-.feedback-card{padding:22px 18px}
-.rating-stars button{width:43px;height:43px}
-.hero h1,.section-top h2,.delivery-heading h2,.story-copy h2,.reservation-intro h2,.closing-banner h2{font-size:46px}
-}
+
 @media(max-width:370px){
 .delivery-grid,.form-two{grid-template-columns:1fr}
 .product-photo{height:185px}
