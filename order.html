@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<!-- ==========================================================
+     الصفحة: أوردر أونلاين
+     المسؤول: زياد
+     الملفات: css/base.css + css/order + js/order.js
+     ========================================================== -->
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="google" content="notranslate">
+  <meta http-equiv="Content-Language" content="ar">
+  <meta name="theme-color" content="#152136">
+  <title>أوردر أونلاين | قطمة</title>
+  <meta name="description" content="اطلب من مطعم قطمة أونلاين: اختار الأطباق، ظبط الكميات، وابعت طلبك على واتساب.">
+  <link rel="icon" href="https://hffcccbugv-arch.github.io/qatma/icons/favicon-32.png" sizes="32x32">
+  <link rel="icon" href="https://hffcccbugv-arch.github.io/qatma/icons/icon-192.png" sizes="192x192">
+  <link rel="apple-touch-icon" href="https://hffcccbugv-arch.github.io/qatma/icons/apple-touch-icon.png">
+  <link rel="manifest" href="site.webmanifest">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="قطمة">
+  <meta property="og:locale" content="ar_EG">
+  <meta property="og:title" content="أوردر أونلاين من قطمة">
+  <meta property="og:description" content="اطلب من مطعم قطمة أونلاين: اختار الأطباق، ظبط الكميات، وابعت طلبك على واتساب.">
+  <meta property="og:image" content="https://hffcccbugv-arch.github.io/qatma/icons/og-image.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:url" content="https://hffcccbugv-arch.github.io/qatma-web/order.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="أوردر أونلاين من قطمة">
+  <meta name="twitter:description" content="اطلب من مطعم قطمة أونلاين: اختار الأطباق، ظبط الكميات، وابعت طلبك على واتساب.">
+  <meta name="twitter:image" content="https://hffcccbugv-arch.github.io/qatma/icons/og-image.jpg">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=DM+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/order.css">
+</head>
+<body>
+  <div class="announcement"><span class="announcement-dot"></span> أكل حلو ومزاج أحلى <span class="announcement-sep">✳</span> بيتعمل طازة كل يوم</div>
+
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="قطمة">
+      <img class="brand-symbol" src="https://hffcccbugv-arch.github.io/qatma/icons/logo.svg" alt="" width="43" height="43">
+      <span class="brand-word">قطمة<small>مطعم مشويات</small></span>
+    </a>
+    <button class="mobile-menu-btn" id="mobileMenuBtn" aria-label="القائمة">☰</button>
+    <nav class="main-nav" id="mainNav">
+      <a href="index.html">Home</a>
+      <a href="menu.html">Menu</a>
+      <a href="order.html">Order online</a>
+      <a href="about.html#reservation">Book your table</a>
+      <a href="contact.html">Contact &amp; Feedback</a>
+    </nav>
+    <button class="header-cart" id="openCart"><span class="bag-icon">▱</span><span>السلة</span><b id="headerCartCount">0</b></button>
+  </header>
+
+  <main>
+    <section class="delivery-section section-pad" id="delivery">
+      <div class="delivery-heading">
+        <div><div class="eyebrow"><span></span> أكلك المفضل لحد باب البيت</div><h2>أوردر <em>دليفري.</em></h2><p>اختار الأطباق، ظبط الكميات، وضيفها للسلة.</p></div>
+        <div class="delivery-badge"><span>✳</span><b>أكل حلو<br>في السكة</b></div>
+      </div>
+      <div class="category-tabs" id="categoryTabs" aria-label="أقسام المنيو"></div>
+      <div class="delivery-grid" id="deliveryGrid"></div>
+      <div class="delivery-foot"><span>✳</span> طلبك على مزاجك. زوّد شوية من اللي بتحبه.</div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="footer-main">
+      <a class="brand brand-footer" href="index.html">
+        <img class="brand-symbol" src="https://hffcccbugv-arch.github.io/qatma/icons/logo.svg" alt="" width="43" height="43">
+        <span class="brand-word">قطمة<small>مطعم مشويات</small></span>
+      </a>
+      <p>
+        أكل حلو. لحظات أحلى.<br>دي طريقة قطمة.<br>
+        <a href="https://wa.me/201000000000">واتساب</a> ·
+        <a href="https://www.facebook.com/">فيسبوك</a> ·
+        <a href="https://www.instagram.com/">انستجرام</a> ·
+        <a dir="ltr" href="tel:+201000000000">01000000000</a>
+      </p>
+      <div class="footer-nav">
+        <a href="index.html">Home</a>
+        <a href="menu.html">Menu</a>
+        <a href="order.html">Order online</a>
+        <a href="about.html#reservation">Book your table</a>
+        <a href="contact.html">Contact &amp; Feedback</a>
+      </div>
+    </div>
+    <div class="footer-bottom">
+      <span>© 2026 مطعم قطمة · كل الحقوق محفوظة</span>
+      <span>بيتعمل بحب <b>✳</b></span>
+    </div>
+  </footer>
+
+  <!-- زرار واتساب ثابت في الركن -->
+  <a class="wa-float" href="https://wa.me/201000000000?text=%D8%A7%D9%84%D8%B3%D9%84%D8%A7%D9%85%20%D8%B9%D9%84%D9%8A%D9%83%D9%85%D8%8C%20%D8%B9%D8%A7%D9%8A%D8%B2%20%D8%A3%D8%B3%D8%A3%D9%84%20%D8%B9%D9%86%20%D9%82%D8%B7%D9%85%D8%A9" target="_blank" rel="noopener" aria-label="كلمنا على واتساب">واتساب</a>
+  <div class="drawer-shade" id="drawerShade"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="سلة الطلب">
+    <div class="drawer-head"><div><span class="eyebrow"><span></span> طلبك</span><h3>السلة <small id="drawerCount">٠ صنف</small></h3></div><button class="close-button" id="closeCart" aria-label="اقفل السلة">×</button></div>
+    <div class="drawer-items" id="cartItems"></div>
+    <div class="drawer-summary">
+      <div class="summary-row"><span>المجموع</span><b id="subtotal">٠ ج.م</b></div>
+      <div class="summary-row"><span>التوصيل</span><b id="deliveryFee">٣٥ ج.م</b></div>
+      <div class="summary-row summary-total"><span>الإجمالي</span><b id="grandTotal">٣٥ ج.م</b></div>
+      <small>سعر التوصيل مبلغ تجريبي وبيتغير.</small>
+      <button class="button button-dark button-full" id="goCheckout">كمّل بياناتك <span>↗</span></button>
+    </div>
+  </aside>
+
+  <div class="checkout-shade" id="checkoutShade">
+    <form class="checkout-panel" id="checkoutForm">
+      <button type="button" class="close-button checkout-close" id="closeCheckout">×</button>
+      <div class="eyebrow"><span></span> آخر خطوة</div><h3>نوصّلهولك<br><em>فين؟</em></h3>
+      <p class="checkout-lead">اكتب بياناتك وعنوان التوصيل.</p>
+      <label>الاسم<input name="name" required placeholder="اسمك بالكامل"></label>
+      <label>رقم الموبايل<input name="phone" type="tel" required placeholder="01xxxxxxxxx"></label>
+      <label>العنوان<textarea name="address" rows="2" required placeholder="الشارع، المنطقة، رقم العمارة، الدور..."></textarea></label>
+      <label>ملاحظات <span class="optional">(اختياري)</span><textarea name="notes" rows="2" placeholder="علامة مميزة أو أي حاجة لازم نعرفها"></textarea></label>
+      <div class="order-review"><div class="summary-row"><span>مجموع الأصناف</span><b id="checkoutSubtotal">٠ ج.م</b></div><div class="summary-row"><span>التوصيل</span><b id="checkoutDelivery">٣٥ ج.م</b></div><div class="summary-row summary-total"><span>الإجمالي</span><b id="checkoutGrandTotal">٣٥ ج.م</b></div></div>
+      <button class="button button-dark button-full" type="submit">أكد الطلب <span>↗</span></button>
+      <div class="form-feedback" id="checkoutFeedback" role="status"></div>
+      <small class="demo-disclaimer">الطلب بيفتح واتساب برسالة فيها كل التفاصيل، والمطعم هو اللي بيأكد.</small>
+    </form>
+  </div>
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="js/home.js"></script>
+</body>
+</html>
