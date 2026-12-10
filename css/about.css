@@ -1,0 +1,18 @@
+/* ==========================================================
+   File: css/about.css
+   Owner: Omar A / عمر أ
+   ----------------------------------------------------------
+   The story photo and the reservation card on the about page.
+   ========================================================== */
+
+@media (max-width: 900px) {
+  .story-photo {
+    min-height: 320px;
+  }
+}
+
+@media (max-width: 650px) {
+  .reservation-note {
+    margin-top: 22px;
+  }
+}
